@@ -222,7 +222,7 @@ static void goomba_act_walk(void) {
             }
         }
 
-        cur_obj_rotate_yaw_toward(o->oGoombaTargetYaw, 0x200);
+        cur_obj_rotate_yaw_toward(o->oGoombaTargetYaw, 0x300);
     }
 }
 

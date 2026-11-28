@@ -32,15 +32,16 @@ DEFINE_DIALOG(DIALOG_002, 1, 2, 95, 200, _("\
    8 CRIMSON COINS"))
 
 DEFINE_DIALOG(DIALOG_003, 1, 2, 95, 200, _("\
-TRACE THE XANTHOUS PATH\n\
-WITH EARTHBOUND STEPS."))
+ TRACE THE XANTHOUS PATH\n\
+  WITH EARTHBOUND STEPS."))
 
-DEFINE_DIALOG(DIALOG_004, 1, 6, 30, 200, _("\
+DEFINE_DIALOG(DIALOG_004, 1, 5, 30, 200, _("\
 Hey friend!\n\
 I heard you got some new\n\
 moves. Apparently, you\n\
 can dive in any direction\n\
-and out of any jump? Oh!\n\
+and out of any jump?\n\
+Oh!\n\
 and you can wall kick up\n\
 to 80 degrees on a wall?\n\
 You gotta show me!"))

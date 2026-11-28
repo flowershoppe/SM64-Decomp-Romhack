@@ -161,4 +161,5 @@ build/us_n64/actors/common0.o: actors/common0.c \
  actors/palameen/anims/table_enum.h actors/palameen/collision.inc.c \
  actors/mesh/collision.inc.c actors/spike_wall/model.inc.c \
  actors/spike_wall/collision.inc.c actors/door_hallway/collision.inc.c \
- actors/door_hallway/model.inc.c
+ actors/door_hallway/model.inc.c actors/short_pole/collision.inc.c \
+ actors/short_pole/model.inc.c

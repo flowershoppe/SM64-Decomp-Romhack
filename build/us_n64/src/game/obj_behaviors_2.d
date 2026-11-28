@@ -86,6 +86,7 @@ build/us_n64/src/game/obj_behaviors_2.o: src/game/obj_behaviors_2.c \
  actors/mesh/collision_header.h actors/spike_wall/geo_header.h \
  actors/spike_wall/collision_header.h \
  actors/door_hallway/collision_header.h actors/door_hallway/geo_header.h \
+ actors/short_pole/collision_header.h actors/short_pole/geo_header.h \
  actors/group11.h actors/group17.h src/audio/external.h \
  include/level_table.h src/game/behavior_actions.h \
  include/behavior_data.h src/game/camera.h src/game/area.h \

@@ -1,0 +1,10 @@
+extern const GeoLayout short_pole_geo[];
+extern u8 short_pole_ci4_sophie_interiorwall_ci4[];
+extern u8 short_pole_ci4_sophie_interiorwall_pal_rgba16[];
+extern Vtx short_pole_short_pole_mesh_layer_1_vtx_cull[8];
+extern Vtx short_pole_short_pole_mesh_layer_1_vtx_0[104];
+extern Gfx short_pole_short_pole_mesh_layer_1_tri_0[];
+extern Gfx mat_short_pole_pole_texture[];
+extern Gfx mat_revert_short_pole_pole_texture[];
+extern Gfx short_pole_short_pole_mesh_layer_1[];
+extern Gfx short_pole_final_revert_mesh_layer_1[];

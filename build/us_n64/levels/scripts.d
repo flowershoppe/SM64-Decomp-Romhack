@@ -94,6 +94,7 @@ build/us_n64/levels/scripts.o: levels/scripts.c include/n64/ultra64.h \
  actors/mesh/collision_header.h actors/spike_wall/geo_header.h \
  actors/spike_wall/collision_header.h \
  actors/door_hallway/collision_header.h actors/door_hallway/geo_header.h \
+ actors/short_pole/collision_header.h actors/short_pole/geo_header.h \
  actors/common1.h actors/group0.h actors/group1.h actors/group2.h \
  actors/group3.h actors/group4.h actors/group5.h actors/group6.h \
  actors/group7.h actors/group8.h actors/group9.h actors/group10.h \

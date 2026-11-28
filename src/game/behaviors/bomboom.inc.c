@@ -114,10 +114,10 @@ void bomboom_attack(void) {
     // Move forward or backward depending on Mario's distance !
     if (o->oDistanceToMario > 800) {
         o->oForwardVel = approach_f32(o->oForwardVel, 4, 0.2, 0.2);
-    } else if (o->oDistanceToMario < 700) {
+    } else if (o->oDistanceToMario < 700 && o->oDistanceToMario > 200) {
         o->oForwardVel = approach_f32(o->oForwardVel, -4, 0.2, 0.2);
     } else {
-        o->oForwardVel = approach_f32(o->oForwardVel, 0, 0.2, 0.2);
+        o->oForwardVel = 0;//approach_f32(o->oForwardVel, 0, 0.2, 0.2);
     }
 
     // Launche a bomb every 40 frames !

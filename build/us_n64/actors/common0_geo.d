@@ -89,6 +89,7 @@ build/us_n64/actors/common0_geo.o: actors/common0_geo.c \
  actors/mesh/collision_header.h actors/spike_wall/geo_header.h \
  actors/spike_wall/collision_header.h \
  actors/door_hallway/collision_header.h actors/door_hallway/geo_header.h \
+ actors/short_pole/collision_header.h actors/short_pole/geo_header.h \
  actors/blue_coin_switch/geo.inc.c actors/test_platform/geo.inc.c \
  actors/amp/geo.inc.c actors/cannon_lid/geo.inc.c \
  actors/cannon_base/geo.inc.c actors/cannon_barrel/geo.inc.c \
@@ -115,4 +116,5 @@ build/us_n64/actors/common0_geo.o: actors/common0_geo.c \
  actors/MODEL_STAR_DOOR/geo.inc.c actors/star_gate/geo.inc.c \
  actors/custom_peach/geo.inc.c actors/owl/geo.inc.c \
  actors/custom_star/geo.inc.c actors/palameen/geo.inc.c \
- actors/spike_wall/geo.inc.c actors/door_hallway/geo.inc.c
+ actors/spike_wall/geo.inc.c actors/door_hallway/geo.inc.c \
+ actors/short_pole/geo.inc.c

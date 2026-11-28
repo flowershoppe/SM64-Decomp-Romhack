@@ -174,6 +174,7 @@ static const LevelScript script_exec_ ## folder [] = { \
 #undef DEFINE_LEVEL
 
 const LevelScript script_func_global_1[] = {
+    LOAD_MODEL_FROM_GEO(MODEL_SHORT_POLE, short_pole_geo),
     LOAD_MODEL_FROM_GEO(MODEL_DOOR_HALLWAY, door_hallway_geo),
     LOAD_MODEL_FROM_GEO(MODEL_SPIKE_WALL, spike_wall_geo),
     LOAD_MODEL_FROM_GEO(MODEL_PALAMEEN, palameen_geo),

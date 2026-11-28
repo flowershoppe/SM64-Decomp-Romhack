@@ -152,3 +152,5 @@ UNUSED static const u64 binid_18 = 18;
 #include "spike_wall/collision.inc.c"
 #include "door_hallway/collision.inc.c"
 #include "door_hallway/model.inc.c"
+#include "short_pole/collision.inc.c"
+#include "short_pole/model.inc.c"

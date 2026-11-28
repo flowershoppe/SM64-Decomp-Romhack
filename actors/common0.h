@@ -262,4 +262,6 @@ extern const Collision unknown_seg8_collision_080262F8[];
 #include "spike_wall/collision_header.h"
 #include "door_hallway/collision_header.h"
 #include "door_hallway/geo_header.h"
+#include "short_pole/collision_header.h"
+#include "short_pole/geo_header.h"
 #endif

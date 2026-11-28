@@ -215,7 +215,7 @@ LOAD build/us_n64/bin/segment2.o
  *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
                 0x0000000002000000                . = DATA_SEGMENT_RELRO_END (., 0x0)
 
-.data           0x0000000002000000    0x20010 load address 0x0000000002000018
+.data           0x0000000002000000    0x20018 load address 0x0000000002000018
                 0x0000000002000000                _fdata = .
  *(.data .data.* .gnu.linkonce.d.*)
  .data          0x0000000002000000        0x0 build/us_n64/bin/segment2.o
@@ -1587,455 +1587,456 @@ LOAD build/us_n64/bin/segment2.o
                 0x0000000002011c14       0xae build/us_n64/bin/segment2.o
  *fill*         0x0000000002011cc2        0x2 
  .data.dialog_text_DIALOG_003
-                0x0000000002011cc4       0x2f build/us_n64/bin/segment2.o
- *fill*         0x0000000002011cf3        0x1 
+                0x0000000002011cc4       0x32 build/us_n64/bin/segment2.o
+ *fill*         0x0000000002011cf6        0x2 
  .data.dialog_text_DIALOG_002
-                0x0000000002011cf4       0x13 build/us_n64/bin/segment2.o
- *fill*         0x0000000002011d07        0x1 
+                0x0000000002011cf8       0x13 build/us_n64/bin/segment2.o
+ *fill*         0x0000000002011d0b        0x1 
  .data.dialog_text_DIALOG_001
-                0x0000000002011d08       0x7b build/us_n64/bin/segment2.o
- *fill*         0x0000000002011d83        0x1 
+                0x0000000002011d0c       0x7b build/us_n64/bin/segment2.o
+ *fill*         0x0000000002011d87        0x1 
  .data.dialog_text_DIALOG_000
-                0x0000000002011d84       0x74 build/us_n64/bin/segment2.o
+                0x0000000002011d88       0x74 build/us_n64/bin/segment2.o
  .data.main_hud_camera_lut
-                0x0000000002011df8       0x18 build/us_n64/bin/segment2.o
-                0x0000000002011df8                main_hud_camera_lut
+                0x0000000002011dfc       0x18 build/us_n64/bin/segment2.o
+                0x0000000002011dfc                main_hud_camera_lut
  .data.main_credits_font_lut
-                0x0000000002011e10       0x94 build/us_n64/bin/segment2.o
-                0x0000000002011e10                main_credits_font_lut
+                0x0000000002011e14       0x94 build/us_n64/bin/segment2.o
+                0x0000000002011e14                main_credits_font_lut
  .data.main_font_lut
-                0x0000000002011ea4      0x400 build/us_n64/bin/segment2.o
-                0x0000000002011ea4                main_font_lut
+                0x0000000002011ea8      0x400 build/us_n64/bin/segment2.o
+                0x0000000002011ea8                main_font_lut
  .data.main_hud_lut
-                0x00000000020122a4       0xec build/us_n64/bin/segment2.o
-                0x00000000020122a4                main_hud_lut
+                0x00000000020122a8       0xec build/us_n64/bin/segment2.o
+                0x00000000020122a8                main_hud_lut
+ *fill*         0x0000000002012394        0x4 
  .data.texture_hud_char_arrow_down
-                0x0000000002012390       0x80 build/us_n64/bin/segment2.o
+                0x0000000002012398       0x80 build/us_n64/bin/segment2.o
  .data.texture_hud_char_arrow_up
-                0x0000000002012410       0x80 build/us_n64/bin/segment2.o
+                0x0000000002012418       0x80 build/us_n64/bin/segment2.o
  .data.texture_hud_char_no_camera
-                0x0000000002012490      0x200 build/us_n64/bin/segment2.o
+                0x0000000002012498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_lakitu
-                0x0000000002012690      0x200 build/us_n64/bin/segment2.o
+                0x0000000002012698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_camera
-                0x0000000002012890      0x200 build/us_n64/bin/segment2.o
+                0x0000000002012898      0x200 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_C_right
-                0x0000000002012a90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012a98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_C_left
-                0x0000000002012ad0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012ad8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_C_down
-                0x0000000002012b10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012b18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_C_up
-                0x0000000002012b50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012b58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_R
-                0x0000000002012b90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012b98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_Z
-                0x0000000002012bd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012bd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_C
-                0x0000000002012c10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012c18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_B
-                0x0000000002012c50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012c58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_button_A
-                0x0000000002012c90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012c98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_ampersand
-                0x0000000002012cd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012cd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_slash
-                0x0000000002012d10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012d18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_ellipsis
-                0x0000000002012d50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012d58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_double_quote_close
-                0x0000000002012d90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012d98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_double_quote_open
-                0x0000000002012dd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012dd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_star_hollow
-                0x0000000002012e10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012e18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_star_filled
-                0x0000000002012e50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012e58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_question
-                0x0000000002012e90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012e98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_apostrophe
-                0x0000000002012ed0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012ed8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_comma
-                0x0000000002012f10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012f18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_interpunct
-                0x0000000002012f50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012f58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_percent
-                0x0000000002012f90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012f98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_period
-                0x0000000002012fd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002012fd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_tilde
-                0x0000000002013010       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013018       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_close_parentheses
-                0x0000000002013050       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013058       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_close_open_parentheses
-                0x0000000002013090       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013098       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_open_parentheses
-                0x00000000020130d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020130d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_multiply
-                0x0000000002013110       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013118       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_coin
-                0x0000000002013150       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013158       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_exclamation
-                0x0000000002013190       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013198       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_left_right_arrow
-                0x00000000020131d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020131d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_z
-                0x0000000002013210       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013218       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_y
-                0x0000000002013250       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013258       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_x
-                0x0000000002013290       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013298       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_w
-                0x00000000020132d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020132d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_v
-                0x0000000002013310       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013318       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_u
-                0x0000000002013350       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013358       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_t
-                0x0000000002013390       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013398       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_s
-                0x00000000020133d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020133d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_r
-                0x0000000002013410       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013418       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_q
-                0x0000000002013450       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013458       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_p
-                0x0000000002013490       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013498       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_o
-                0x00000000020134d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020134d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_n
-                0x0000000002013510       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013518       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_m
-                0x0000000002013550       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013558       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_l
-                0x0000000002013590       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013598       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_k
-                0x00000000020135d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020135d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_j
-                0x0000000002013610       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013618       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_i
-                0x0000000002013650       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013658       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_h
-                0x0000000002013690       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013698       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_g
-                0x00000000020136d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020136d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_f
-                0x0000000002013710       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013718       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_e
-                0x0000000002013750       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013758       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_d
-                0x0000000002013790       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013798       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_c
-                0x00000000020137d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020137d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_b
-                0x0000000002013810       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013818       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_a
-                0x0000000002013850       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013858       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_Z
-                0x0000000002013890       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013898       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_Y
-                0x00000000020138d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020138d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_X
-                0x0000000002013910       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013918       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_W
-                0x0000000002013950       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013958       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_V
-                0x0000000002013990       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013998       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_U
-                0x00000000020139d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020139d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_T
-                0x0000000002013a10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013a18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_S
-                0x0000000002013a50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013a58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_R
-                0x0000000002013a90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013a98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_Q
-                0x0000000002013ad0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013ad8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_P
-                0x0000000002013b10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013b18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_O
-                0x0000000002013b50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013b58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_N
-                0x0000000002013b90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013b98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_M
-                0x0000000002013bd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013bd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_L
-                0x0000000002013c10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013c18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_K
-                0x0000000002013c50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013c58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_J
-                0x0000000002013c90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013c98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_I
-                0x0000000002013cd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013cd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_H
-                0x0000000002013d10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013d18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_G
-                0x0000000002013d50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013d58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_F
-                0x0000000002013d90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013d98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_E
-                0x0000000002013dd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013dd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_D
-                0x0000000002013e10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013e18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_C
-                0x0000000002013e50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013e58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_B
-                0x0000000002013e90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013e98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_A
-                0x0000000002013ed0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013ed8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_9
-                0x0000000002013f10       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013f18       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_8
-                0x0000000002013f50       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013f58       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_7
-                0x0000000002013f90       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013f98       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_6
-                0x0000000002013fd0       0x40 build/us_n64/bin/segment2.o
+                0x0000000002013fd8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_5
-                0x0000000002014010       0x40 build/us_n64/bin/segment2.o
+                0x0000000002014018       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_4
-                0x0000000002014050       0x40 build/us_n64/bin/segment2.o
+                0x0000000002014058       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_3
-                0x0000000002014090       0x40 build/us_n64/bin/segment2.o
+                0x0000000002014098       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_2
-                0x00000000020140d0       0x40 build/us_n64/bin/segment2.o
+                0x00000000020140d8       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_1
-                0x0000000002014110       0x40 build/us_n64/bin/segment2.o
+                0x0000000002014118       0x40 build/us_n64/bin/segment2.o
  .data.texture_font_char_us_0
-                0x0000000002014150       0x40 build/us_n64/bin/segment2.o
+                0x0000000002014158       0x40 build/us_n64/bin/segment2.o
  .data.texture_credits_char_period
-                0x0000000002014190       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014198       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_Z
-                0x0000000002014210       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014218       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_Y
-                0x0000000002014290       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014298       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_X
-                0x0000000002014310       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014318       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_W
-                0x0000000002014390       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014398       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_V
-                0x0000000002014410       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014418       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_U
-                0x0000000002014490       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014498       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_T
-                0x0000000002014510       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014518       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_S
-                0x0000000002014590       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014598       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_R
-                0x0000000002014610       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014618       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_Q
-                0x0000000002014690       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014698       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_P
-                0x0000000002014710       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014718       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_O
-                0x0000000002014790       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014798       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_N
-                0x0000000002014810       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014818       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_M
-                0x0000000002014890       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014898       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_L
-                0x0000000002014910       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014918       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_K
-                0x0000000002014990       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014998       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_J
-                0x0000000002014a10       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014a18       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_I
-                0x0000000002014a90       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014a98       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_H
-                0x0000000002014b10       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014b18       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_G
-                0x0000000002014b90       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014b98       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_F
-                0x0000000002014c10       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014c18       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_E
-                0x0000000002014c90       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014c98       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_D
-                0x0000000002014d10       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014d18       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_C
-                0x0000000002014d90       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014d98       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_B
-                0x0000000002014e10       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014e18       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_A
-                0x0000000002014e90       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014e98       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_6
-                0x0000000002014f10       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014f18       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_4
-                0x0000000002014f90       0x80 build/us_n64/bin/segment2.o
+                0x0000000002014f98       0x80 build/us_n64/bin/segment2.o
  .data.texture_credits_char_3
-                0x0000000002015010       0x80 build/us_n64/bin/segment2.o
+                0x0000000002015018       0x80 build/us_n64/bin/segment2.o
  .data.texture_hud_char_beta_key
-                0x0000000002015090      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015098      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_decimal_point
-                0x0000000002015290      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015298      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_star
-                0x0000000002015490      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_mario_head
-                0x0000000002015690      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_silver_coin
-                0x0000000002015890      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015898      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_red_coin
-                0x0000000002015a90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015a98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_coin
-                0x0000000002015c90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015c98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_multiply
-                0x0000000002015e90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002015e98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_minus
-                0x0000000002016090      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016098      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_percent
-                0x0000000002016290      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016298      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_ampersand
-                0x0000000002016490      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_question
-                0x0000000002016690      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_double_exclamation
-                0x0000000002016890      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016898      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_exclamation
-                0x0000000002016a90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016a98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_umlaut
-                0x0000000002016c90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016c98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_double_quote
-                0x0000000002016e90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002016e98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_apostrophe
-                0x0000000002017090      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017098      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_Z
-                0x0000000002017290      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017298      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_Y
-                0x0000000002017490      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_X
-                0x0000000002017690      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_W
-                0x0000000002017890      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017898      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_V
-                0x0000000002017a90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017a98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_U
-                0x0000000002017c90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017c98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_T
-                0x0000000002017e90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002017e98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_S
-                0x0000000002018090      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018098      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_R
-                0x0000000002018290      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018298      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_Q
-                0x0000000002018490      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_P
-                0x0000000002018690      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_O
-                0x0000000002018890      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018898      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_N
-                0x0000000002018a90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018a98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_M
-                0x0000000002018c90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018c98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_L
-                0x0000000002018e90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002018e98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_K
-                0x0000000002019090      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019098      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_J
-                0x0000000002019290      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019298      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_I
-                0x0000000002019490      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_H
-                0x0000000002019690      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_G
-                0x0000000002019890      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019898      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_F
-                0x0000000002019a90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019a98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_E
-                0x0000000002019c90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019c98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_D
-                0x0000000002019e90      0x200 build/us_n64/bin/segment2.o
+                0x0000000002019e98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_C
-                0x000000000201a090      0x200 build/us_n64/bin/segment2.o
+                0x000000000201a098      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_B
-                0x000000000201a290      0x200 build/us_n64/bin/segment2.o
+                0x000000000201a298      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_A
-                0x000000000201a490      0x200 build/us_n64/bin/segment2.o
+                0x000000000201a498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_9
-                0x000000000201a690      0x200 build/us_n64/bin/segment2.o
+                0x000000000201a698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_8
-                0x000000000201a890      0x200 build/us_n64/bin/segment2.o
+                0x000000000201a898      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_7
-                0x000000000201aa90      0x200 build/us_n64/bin/segment2.o
+                0x000000000201aa98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_6
-                0x000000000201ac90      0x200 build/us_n64/bin/segment2.o
+                0x000000000201ac98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_5
-                0x000000000201ae90      0x200 build/us_n64/bin/segment2.o
+                0x000000000201ae98      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_4
-                0x000000000201b090      0x200 build/us_n64/bin/segment2.o
+                0x000000000201b098      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_3
-                0x000000000201b290      0x200 build/us_n64/bin/segment2.o
+                0x000000000201b298      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_2
-                0x000000000201b490      0x200 build/us_n64/bin/segment2.o
+                0x000000000201b498      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_1
-                0x000000000201b690      0x200 build/us_n64/bin/segment2.o
+                0x000000000201b698      0x200 build/us_n64/bin/segment2.o
  .data.texture_hud_char_0
-                0x000000000201b890      0x200 build/us_n64/bin/segment2.o
+                0x000000000201b898      0x200 build/us_n64/bin/segment2.o
  .data.puppyprint_kerning_lut
-                0x000000000201ba90      0x17c build/us_n64/bin/segment2.o
-                0x000000000201ba90                puppyprint_kerning_lut
+                0x000000000201ba98      0x17c build/us_n64/bin/segment2.o
+                0x000000000201ba98                puppyprint_kerning_lut
  .data.puppyprint_font_lut
-                0x000000000201bc0c       0x10 build/us_n64/bin/segment2.o
-                0x000000000201bc0c                puppyprint_font_lut
+                0x000000000201bc14       0x10 build/us_n64/bin/segment2.o
+                0x000000000201bc14                puppyprint_font_lut
  .data.gPuppyPrintFontTable
-                0x000000000201bc1c       0x10 build/us_n64/bin/segment2.o
-                0x000000000201bc1c                gPuppyPrintFontTable
+                0x000000000201bc24       0x10 build/us_n64/bin/segment2.o
+                0x000000000201bc24                gPuppyPrintFontTable
  .data.sPPFont_vanilla
-                0x000000000201bc2c       0x18 build/us_n64/bin/segment2.o
-                0x000000000201bc2c                sPPFont_vanilla
+                0x000000000201bc34       0x18 build/us_n64/bin/segment2.o
+                0x000000000201bc34                sPPFont_vanilla
  .data.sPPFont_plain
-                0x000000000201bc44       0x18 build/us_n64/bin/segment2.o
-                0x000000000201bc44                sPPFont_plain
+                0x000000000201bc4c       0x18 build/us_n64/bin/segment2.o
+                0x000000000201bc4c                sPPFont_plain
  .data.sPPFont_outline
-                0x000000000201bc5c       0x18 build/us_n64/bin/segment2.o
-                0x000000000201bc5c                sPPFont_outline
+                0x000000000201bc64       0x18 build/us_n64/bin/segment2.o
+                0x000000000201bc64                sPPFont_outline
  .data.sPPFont_default
-                0x000000000201bc74       0x18 build/us_n64/bin/segment2.o
-                0x000000000201bc74                sPPFont_default
+                0x000000000201bc7c       0x18 build/us_n64/bin/segment2.o
+                0x000000000201bc7c                sPPFont_default
  .data.small_font_offsets_vanilla
-                0x000000000201bc8c       0xbe build/us_n64/bin/segment2.o
-                0x000000000201bc8c                small_font_offsets_vanilla
- *fill*         0x000000000201bd4a        0x2 
+                0x000000000201bc94       0xbe build/us_n64/bin/segment2.o
+                0x000000000201bc94                small_font_offsets_vanilla
+ *fill*         0x000000000201bd52        0x2 
  .data.small_font_kerning_vanilla
-                0x000000000201bd4c       0x5e build/us_n64/bin/segment2.o
- *fill*         0x000000000201bdaa        0x2 
+                0x000000000201bd54       0x5e build/us_n64/bin/segment2.o
+ *fill*         0x000000000201bdb2        0x2 
  .data.small_font_offsets_plain
-                0x000000000201bdac       0xbe build/us_n64/bin/segment2.o
-                0x000000000201bdac                small_font_offsets_plain
- *fill*         0x000000000201be6a        0x2 
+                0x000000000201bdb4       0xbe build/us_n64/bin/segment2.o
+                0x000000000201bdb4                small_font_offsets_plain
+ *fill*         0x000000000201be72        0x2 
  .data.small_font_kerning_plain
-                0x000000000201be6c       0x5e build/us_n64/bin/segment2.o
- *fill*         0x000000000201beca        0x2 
+                0x000000000201be74       0x5e build/us_n64/bin/segment2.o
+ *fill*         0x000000000201bed2        0x2 
  .data.small_font_offsets_outline
-                0x000000000201becc       0xbe build/us_n64/bin/segment2.o
-                0x000000000201becc                small_font_offsets_outline
- *fill*         0x000000000201bf8a        0x2 
+                0x000000000201bed4       0xbe build/us_n64/bin/segment2.o
+                0x000000000201bed4                small_font_offsets_outline
+ *fill*         0x000000000201bf92        0x2 
  .data.small_font_kerning_outline
-                0x000000000201bf8c       0x5e build/us_n64/bin/segment2.o
- *fill*         0x000000000201bfea        0x2 
+                0x000000000201bf94       0x5e build/us_n64/bin/segment2.o
+ *fill*         0x000000000201bff2        0x2 
  .data.small_font_offsets_default
-                0x000000000201bfec       0xbe build/us_n64/bin/segment2.o
-                0x000000000201bfec                small_font_offsets_default
- *fill*         0x000000000201c0aa        0x2 
+                0x000000000201bff4       0xbe build/us_n64/bin/segment2.o
+                0x000000000201bff4                small_font_offsets_default
+ *fill*         0x000000000201c0b2        0x2 
  .data.small_font_kerning_default
-                0x000000000201c0ac       0x5e build/us_n64/bin/segment2.o
-                0x000000000201c0ac                small_font_kerning_default
- *fill*         0x000000000201c10a        0x6 
+                0x000000000201c0b4       0x5e build/us_n64/bin/segment2.o
+                0x000000000201c0b4                small_font_kerning_default
+ *fill*         0x000000000201c112        0x6 
  .data.small_font_vanilla
-                0x000000000201c110      0xfc0 build/us_n64/bin/segment2.o
+                0x000000000201c118      0xfc0 build/us_n64/bin/segment2.o
  .data.small_font_plain
-                0x000000000201d0d0      0xfc0 build/us_n64/bin/segment2.o
+                0x000000000201d0d8      0xfc0 build/us_n64/bin/segment2.o
  .data.small_font_outline
-                0x000000000201e090      0xfc0 build/us_n64/bin/segment2.o
+                0x000000000201e098      0xfc0 build/us_n64/bin/segment2.o
  .data.small_font_default
-                0x000000000201f050      0xfc0 build/us_n64/bin/segment2.o
+                0x000000000201f058      0xfc0 build/us_n64/bin/segment2.o
 
 .data1
  *(.data1)
 
 .got.plt
  *(.got.plt)
-                0x0000000002020010                . = .
-                0x0000000002020010                . = .
-                0x0000000002028000                _gp = (ALIGN (0x10) + 0x7ff0)
+                0x0000000002020018                . = .
+                0x0000000002020018                . = .
+                0x0000000002028010                _gp = (ALIGN (0x10) + 0x7ff0)
 
 .got
  *(.got)
@@ -2048,29 +2049,29 @@ LOAD build/us_n64/bin/segment2.o
 
 .lit4
  *(.lit4)
-                0x0000000002020010                _edata = .
+                0x0000000002020018                _edata = .
                 [!provide]                        PROVIDE (edata = .)
-                0x0000000002020010                . = .
-                0x0000000002020010                __bss_start = .
-                0x0000000002020010                _fbss = .
+                0x0000000002020018                . = .
+                0x0000000002020018                __bss_start = .
+                0x0000000002020018                _fbss = .
 
 .sbss
  *(.dynsbss)
  *(.sbss .sbss.* .gnu.linkonce.sb.*)
  *(.scommon)
 
-.bss            0x0000000002020010        0x0 load address 0x0000000002020028
+.bss            0x0000000002020018        0x0 load address 0x0000000002020030
  *(.dynbss)
  *(.bss .bss.* .gnu.linkonce.b.*)
- .bss           0x0000000002020010        0x0 build/us_n64/bin/segment2.o
+ .bss           0x0000000002020018        0x0 build/us_n64/bin/segment2.o
  *(COMMON)
-                0x0000000002020010                . = ALIGN ((. != 0x0)?0x4:0x1)
-                0x0000000002020010                . = ALIGN (0x4)
-                0x0000000002020010                . = SEGMENT_START ("ldata-segment", .)
-                0x0000000002020010                . = ALIGN (0x4)
-                0x0000000002020010                _end = .
+                0x0000000002020018                . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x0000000002020018                . = ALIGN (0x4)
+                0x0000000002020018                . = SEGMENT_START ("ldata-segment", .)
+                0x0000000002020018                . = ALIGN (0x4)
+                0x0000000002020018                _end = .
                 [!provide]                        PROVIDE (end = .)
-                0x0000000002020010                . = DATA_SEGMENT_END (.)
+                0x0000000002020018                . = DATA_SEGMENT_END (.)
 
 .stab
  *(.stab)

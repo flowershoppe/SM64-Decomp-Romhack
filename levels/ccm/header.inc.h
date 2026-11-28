@@ -499,7 +499,7 @@ extern Vtx ccm_dl_tree_mesh_layer_5_vtx_cull[8];
 extern Vtx ccm_dl_tree_mesh_layer_5_vtx_0[283];
 extern Gfx ccm_dl_tree_mesh_layer_5_tri_0[];
 extern Vtx ccm_dl_tree_mesh_layer_6_vtx_cull[8];
-extern Vtx ccm_dl_tree_mesh_layer_6_vtx_0[314];
+extern Vtx ccm_dl_tree_mesh_layer_6_vtx_0[388];
 extern Gfx ccm_dl_tree_mesh_layer_6_tri_0[];
 extern Vtx ccm_dl_tree_001_mesh_layer_6_vtx_cull[8];
 extern Vtx ccm_dl_tree_001_mesh_layer_6_vtx_0[51];

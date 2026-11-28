@@ -59,3 +59,4 @@
 #include "palameen/geo.inc.c"
 #include "spike_wall/geo.inc.c"
 #include "door_hallway/geo.inc.c"
+#include "short_pole/geo.inc.c"
