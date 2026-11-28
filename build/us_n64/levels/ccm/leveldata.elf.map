@@ -216,10 +216,10 @@ LOAD build/us_n64/levels/ccm/leveldata.o
  *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
                 0x0000000007000000                . = DATA_SEGMENT_RELRO_END (., 0x0)
 
-.data           0x0000000007000000   0x141f68 load address 0x0000000007000018
+.data           0x0000000007000000   0x141eb0 load address 0x0000000007000018
                 0x0000000007000000                _fdata = .
  *(.data .data.* .gnu.linkonce.d.*)
- .data          0x0000000007000000   0x141f68 build/us_n64/levels/ccm/leveldata.o
+ .data          0x0000000007000000   0x141eb0 build/us_n64/levels/ccm/leveldata.o
                 0x0000000007000000                ccm_dl_final_revert_mesh_layer_4_008
                 0x0000000007000040                ccm_dl_final_revert_mesh_layer_5_006
                 0x0000000007000080                ccm_dl_final_revert_mesh_layer_1_009
@@ -3129,51 +3129,51 @@ LOAD build/us_n64/levels/ccm/leveldata.o
                 0x000000000710a48c                ccm_area_10_collision
                 0x00000000071105ec                ccm_area_1_macro_objs
                 0x00000000071105f0                ccm_area_1_collision
-                0x000000000711facc                ccm_seg7_trajectory_penguin_race
-                0x000000000711fc78                ccm_seg7_area_2_macro_objs
-                0x000000000711fe14                ccm_seg7_area_2_collision
-                0x0000000007123308                ccm_seg7_dl_070207F0
-                0x0000000007123bc8                ccm_seg7_dl_0701FE60
-                0x0000000007123cb8                ccm_seg7_dl_0701FD78
-                0x0000000007123db8                ccm_seg7_dl_0701FC78
-                0x0000000007125198                ccm_seg7_dl_0701E6B0
-                0x0000000007125298                ccm_seg7_dl_0701E558
-                0x00000000071267c0                ccm_seg7_dl_0701CE30
-                0x000000000712c2c0                ccm_movtex_penguin_puddle_water
-                0x000000000712c2f0                ccm_seg7_trajectory_ropeway_lift
-                0x000000000712c33c                ccm_seg7_trajectory_snowman
-                0x000000000712c430                ccm_seg7_collision_ropeway_lift
-                0x000000000712c638                ccm_seg7_area_1_macro_objs
-                0x000000000712c7ac                ccm_seg7_area_1_collision
-                0x000000000712f9a0                ccm_seg7_dl_07013870
-                0x000000000712fb40                ccm_seg7_dl_070136D0
-                0x0000000007130500                ccm_seg7_dl_07012BD8
-                0x00000000071316c0                ccm_seg7_dl_070118B0
-                0x0000000007131f70                ccm_seg7_dl_07010F28
-                0x0000000007132310                ccm_seg7_dl_07010B50
-                0x0000000007132468                ccm_seg7_dl_070109D0
-                0x00000000071327b8                ccm_seg7_dl_07010660
-                0x0000000007133078                ccm_seg7_dl_0700FD08
-                0x0000000007133260                ccm_seg7_dl_0700FB00
-                0x0000000007133598                ccm_seg7_dl_0700F780
-                0x00000000071336a8                ccm_seg7_dl_0700F650
-                0x00000000071338a8                ccm_seg7_dl_0700F440
-                0x00000000071342a0                ccm_seg7_dl_0700E970
-                0x00000000071344e8                ccm_seg7_dl_0700E708
-                0x0000000007134d50                ccm_seg7_dl_0700DDF0
-                0x00000000071354c0                ccm_seg7_dl_0700D578
-                0x0000000007136588                ccm_seg7_dl_0700C380
-                0x0000000007137620                ccm_seg7_dl_0700B1D8
-                0x0000000007137740                ccm_seg7_dl_0700B090
+                0x000000000711fa10                ccm_seg7_trajectory_penguin_race
+                0x000000000711fbbc                ccm_seg7_area_2_macro_objs
+                0x000000000711fd58                ccm_seg7_area_2_collision
+                0x0000000007123250                ccm_seg7_dl_070207F0
+                0x0000000007123b10                ccm_seg7_dl_0701FE60
+                0x0000000007123c00                ccm_seg7_dl_0701FD78
+                0x0000000007123d00                ccm_seg7_dl_0701FC78
+                0x00000000071250e0                ccm_seg7_dl_0701E6B0
+                0x00000000071251e0                ccm_seg7_dl_0701E558
+                0x0000000007126708                ccm_seg7_dl_0701CE30
+                0x000000000712c208                ccm_movtex_penguin_puddle_water
+                0x000000000712c238                ccm_seg7_trajectory_ropeway_lift
+                0x000000000712c284                ccm_seg7_trajectory_snowman
+                0x000000000712c378                ccm_seg7_collision_ropeway_lift
+                0x000000000712c580                ccm_seg7_area_1_macro_objs
+                0x000000000712c6f4                ccm_seg7_area_1_collision
+                0x000000000712f8e8                ccm_seg7_dl_07013870
+                0x000000000712fa88                ccm_seg7_dl_070136D0
+                0x0000000007130448                ccm_seg7_dl_07012BD8
+                0x0000000007131608                ccm_seg7_dl_070118B0
+                0x0000000007131eb8                ccm_seg7_dl_07010F28
+                0x0000000007132258                ccm_seg7_dl_07010B50
+                0x00000000071323b0                ccm_seg7_dl_070109D0
+                0x0000000007132700                ccm_seg7_dl_07010660
+                0x0000000007132fc0                ccm_seg7_dl_0700FD08
+                0x00000000071331a8                ccm_seg7_dl_0700FB00
+                0x00000000071334e0                ccm_seg7_dl_0700F780
+                0x00000000071335f0                ccm_seg7_dl_0700F650
+                0x00000000071337f0                ccm_seg7_dl_0700F440
+                0x00000000071341e8                ccm_seg7_dl_0700E970
+                0x0000000007134430                ccm_seg7_dl_0700E708
+                0x0000000007134c98                ccm_seg7_dl_0700DDF0
+                0x0000000007135408                ccm_seg7_dl_0700D578
+                0x00000000071364d0                ccm_seg7_dl_0700C380
+                0x0000000007137568                ccm_seg7_dl_0700B1D8
+                0x0000000007137688                ccm_seg7_dl_0700B090
 
 .data1
  *(.data1)
 
 .got.plt
  *(.got.plt)
-                0x0000000007141f68                . = .
-                0x0000000007141f68                . = .
-                0x0000000007149f60                _gp = (ALIGN (0x10) + 0x7ff0)
+                0x0000000007141eb0                . = .
+                0x0000000007141eb0                . = .
+                0x0000000007149ea0                _gp = (ALIGN (0x10) + 0x7ff0)
 
 .got
  *(.got)
@@ -3186,29 +3186,29 @@ LOAD build/us_n64/levels/ccm/leveldata.o
 
 .lit4
  *(.lit4)
-                0x0000000007141f68                _edata = .
+                0x0000000007141eb0                _edata = .
                 [!provide]                        PROVIDE (edata = .)
-                0x0000000007141f68                . = .
-                0x0000000007141f68                __bss_start = .
-                0x0000000007141f68                _fbss = .
+                0x0000000007141eb0                . = .
+                0x0000000007141eb0                __bss_start = .
+                0x0000000007141eb0                _fbss = .
 
 .sbss
  *(.dynsbss)
  *(.sbss .sbss.* .gnu.linkonce.sb.*)
  *(.scommon)
 
-.bss            0x0000000007141f68        0x0 load address 0x0000000007141f80
+.bss            0x0000000007141eb0        0x0 load address 0x0000000007141ec8
  *(.dynbss)
  *(.bss .bss.* .gnu.linkonce.b.*)
- .bss           0x0000000007141f68        0x0 build/us_n64/levels/ccm/leveldata.o
+ .bss           0x0000000007141eb0        0x0 build/us_n64/levels/ccm/leveldata.o
  *(COMMON)
-                0x0000000007141f68                . = ALIGN ((. != 0x0)?0x4:0x1)
-                0x0000000007141f68                . = ALIGN (0x4)
-                0x0000000007141f68                . = SEGMENT_START ("ldata-segment", .)
-                0x0000000007141f68                . = ALIGN (0x4)
-                0x0000000007141f68                _end = .
+                0x0000000007141eb0                . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x0000000007141eb0                . = ALIGN (0x4)
+                0x0000000007141eb0                . = SEGMENT_START ("ldata-segment", .)
+                0x0000000007141eb0                . = ALIGN (0x4)
+                0x0000000007141eb0                _end = .
                 [!provide]                        PROVIDE (end = .)
-                0x0000000007141f68                . = DATA_SEGMENT_END (.)
+                0x0000000007141eb0                . = DATA_SEGMENT_END (.)
 
 .stab
  *(.stab)

@@ -351,7 +351,7 @@ const LevelScript level_bbh_entry[] = {
 		OBJECT(MODEL_GOOMBA, 1174, -2421, 863, 0, 84, 0, 0x00000000, bhvGoomba),
 		OBJECT(MODEL_GOOMBA, -1160, -285, 1108, 0, 84, 0, 0x00000000, bhvGoomba),
 		OBJECT(MODEL_GOOMBA, -963, 1481, -1757, 0, 84, 0, 0x00000000, bhvGoomba),
-		OBJECT(MODEL_SHORT_POLE, -2034, 295, -517, 0, 84, 0, 0x00000000, bhvDddMovingPole),
+		OBJECT(MODEL_SHORT_POLE, -134, 195, -367, 0, 84, 0, 0x00000000, bhvDddMovingPole),
 		OBJECT(MODEL_SHORT_POLE, 116, -1305, -117, 0, 84, 0, 0x00000000, bhvDddMovingPole),
 		OBJECT(MODEL_NONE, -287, -3574, -2570, 0, 9, 0, (0x0A << 16), bhvInstantActiveWarp),
 		OBJECT(MODEL_NONE, -462, -3513, -3563, 0, 80, 0, (30 << 24) | (0x0B << 16), bhvWarp),

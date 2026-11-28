@@ -50,7 +50,7 @@ const LevelScript level_ccm_entry[] = {
 	/* Fast64 end persistent block [level commands] */
 
 	AREA(1, ccm_area_1),
-		WARP_NODE(0x01, LEVEL_JRB, 0x01, 0x05, WARP_NO_CHECKPOINT),
+		WARP_NODE(0x01, LEVEL_JRB, 0x04, 0x05, WARP_NO_CHECKPOINT),
 		WARP_NODE(0x03, LEVEL_BBH, 0x01, 0x03, WARP_NO_CHECKPOINT),
 		WARP_NODE(0xF1, LEVEL_CCM, 0x01, 0x02, WARP_NO_CHECKPOINT),
 		WARP_NODE(0x0A, LEVEL_CCM, 0x01, 0x04, WARP_NO_CHECKPOINT),
