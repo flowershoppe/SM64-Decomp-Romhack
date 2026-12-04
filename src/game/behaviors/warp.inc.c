@@ -8,10 +8,11 @@ void bhv_warp_loop(void) {
             o->hitboxRadius = 50.0f;
         } else if (radius >= 0xF0) {
             o->hitboxRadius = 5000.0f;
+            o->hitboxHeight = 5000.0f;
         } else {
             o->hitboxRadius = radius * 10.0f;
         }
-        o->hitboxHeight = 5000.0f;
+        o->hitboxHeight = 200.0f;
     }
 
     o->oInteractStatus = INT_STATUS_NONE;

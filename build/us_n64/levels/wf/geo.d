@@ -62,4 +62,5 @@ build/us_n64/levels/wf/geo.o: levels/wf/geo.c include/n64/ultra64.h \
  levels/wf/breakable_wall_left/geo.inc.c \
  levels/wf/kickable_board/geo.inc.c levels/wf/tower_door/geo.inc.c \
  levels/wf/areas/1/geo.inc.c levels/wf/geo.inc.c \
- levels/wf/area_1/geo.inc.c src/game/envfx_snow.h
+ levels/wf/area_1/geo.inc.c src/game/envfx_snow.h \
+ levels/wf/area_2/geo.inc.c

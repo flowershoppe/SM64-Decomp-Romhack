@@ -3,7 +3,7 @@
 const GeoLayout jrb_area_2_geo[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, 6609, 58, 13469, 0, 90, 0, jrb_dl_arch_003_mesh_layer_1),
+		GEO_TRANSLATE_NODE_WITH_DL(LAYER_OPAQUE, 6609, 58, 13469, jrb_dl_arch_003_mesh_layer_1),
 		GEO_OPEN_NODE(),
 			GEO_DISPLAY_LIST(LAYER_TRANSPARENT, jrb_dl_arch_003_mesh_layer_5),
 			GEO_DISPLAY_LIST(LAYER_TRANSPARENT, jrb_dl_final_revert_mesh_layer_5_001),

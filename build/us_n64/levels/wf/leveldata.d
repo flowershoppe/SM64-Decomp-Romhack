@@ -92,4 +92,5 @@ build/us_n64/levels/wf/leveldata.o: levels/wf/leveldata.c \
  src/game/segment2.h src/game/mario_misc.h \
  src/game/mario_actions_cutscene.h src/game/memory.h \
  src/engine/geo_layout.h src/game/puppycam2.h include/level_table.h \
- levels/wf/model.inc.c
+ levels/wf/area_2/collision.inc.c levels/wf/area_2/macro.inc.c \
+ levels/wf/area_2/spline.inc.c levels/wf/model.inc.c
