@@ -69,7 +69,7 @@ const GeoLayout ccm_area_8_geo[] = {
 		GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, -8429, -9067, 4929, 0, 20, 0, ccm_dl_death_plane_004_mesh_layer_1),
 		GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, -15282, -191, 256, 90, 0, -125, ccm_dl_spiral_tower_001_mesh_layer_1),
 		GEO_OPEN_NODE(),
-			GEO_DISPLAY_LIST(LAYER_OPAQUE, ccm_dl_final_revert_mesh_layer_1_008),
+			GEO_DISPLAY_LIST(LAYER_OPAQUE, ccm_dl_final_revert_mesh_layer_1_009),
 		GEO_CLOSE_NODE(),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),

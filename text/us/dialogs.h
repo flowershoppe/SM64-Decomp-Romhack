@@ -29,11 +29,12 @@ village. I'm too afraid\n\
 to leave now!"))
 
 DEFINE_DIALOG(DIALOG_002, 1, 2, 95, 200, _("\
-   8 CRIMSON COINS"))
+  AND FIVE BECAME ONE"))
 
 DEFINE_DIALOG(DIALOG_003, 1, 2, 95, 200, _("\
- TRACE THE XANTHOUS PATH\n\
-  WITH EARTHBOUND STEPS."))
+THEY JOURNEYED TO ALL\n\
+  PLACES AND NEVER\n\
+    LOOKED BACK."))
 
 DEFINE_DIALOG(DIALOG_004, 1, 5, 30, 200, _("\
 Hey friend!\n\
@@ -46,7 +47,7 @@ and you can wall kick up\n\
 to 80 degrees on a wall?\n\
 You gotta show me!"))
 
-DEFINE_DIALOG(DIALOG_005, 1, 3, 30, 200, _("\
+DEFINE_DIALOG(DIALOG_005, 1, 5, 30, 200, _("\
 I think you'll need to\n\
 use your new moves in\n\
 some creative ways\n\
@@ -154,12 +155,13 @@ then a wall kick.\n\
 For extra distance,\n\
 you can then dive."))
 
-DEFINE_DIALOG(DIALOG_016, 1, 3, 30, 200, _("\
+DEFINE_DIALOG(DIALOG_016, 1, 5, 30, 200, _("\
 Whew... you're heavier\n\
 than I thought you\n\
 would be. This is as\n\
 far as I can take you,\n\
-friend. Please,\n\
+friend.\n\
+Please,\n\
 reclaim our power stars!"))
 
 DEFINE_DIALOG(DIALOG_017, 1, 4, 95, 200, _("\
@@ -204,7 +206,7 @@ platform.\n\
 Thank you for playing\n\
 and have fun."))
 
-DEFINE_DIALOG(DIALOG_022, 1, 3, 30, 200, _("\
+DEFINE_DIALOG(DIALOG_022, 1, 5, 30, 200, _("\
 We haven't been able to\n\
 enter Strix Temple since\n\
 those jerks arrived.\n\

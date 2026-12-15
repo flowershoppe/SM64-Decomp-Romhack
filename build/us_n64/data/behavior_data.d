@@ -110,7 +110,8 @@ build/us_n64/data/behavior_data.o: data/behavior_data.c include/sm64.h \
  levels/wdw/header.h levels/jrb/header.h levels/jrb/header.inc.h \
  levels/thi/header.h levels/ttc/header.h levels/rr/header.h \
  levels/rr/header.inc.h levels/castle_grounds/header.h \
- levels/bitdw/header.h levels/lll/header.h levels/sa/header.h \
- levels/bitfs/header.h levels/ddd/header.h levels/wf/header.h \
- levels/wf/header.inc.h levels/bowser_2/header.h levels/ttm/header.h \
- include/make_const_nonconst.h include/behavior_data.h
+ levels/bitdw/header.h levels/lll/header.h levels/lll/header.inc.h \
+ levels/sa/header.h levels/bitfs/header.h levels/ddd/header.h \
+ levels/wf/header.h levels/wf/header.inc.h levels/bowser_2/header.h \
+ levels/ttm/header.h include/make_const_nonconst.h \
+ include/behavior_data.h

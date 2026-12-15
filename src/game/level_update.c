@@ -558,14 +558,14 @@ void check_instant_warp(void) {
                 gMarioObject->header.gfx.pos[1] = gMarioState->pos[1];
                 gMarioObject->header.gfx.pos[2] = gMarioState->pos[2];
 
-                cameraAngle = gMarioState->area->camera->yaw;
+                //cameraAngle = gMarioState->area->camera->yaw;
 
                 change_area(warp->area);
                 gMarioState->area = gCurrentArea;
 
-                warp_camera(warp->displacement[0], warp->displacement[1], warp->displacement[2]);
+                //warp_camera(warp->displacement[0], warp->displacement[1], warp->displacement[2]);
 
-                gMarioState->area->camera->yaw = cameraAngle;
+                //gMarioState->area->camera->yaw = 90;//cameraAngle;
             }
         }
     }
@@ -1408,6 +1408,7 @@ s32 lvl_set_current_level(UNUSED s16 initOrUpdate, s32 levelNum) {
 	if (gCurrLevelNum == LEVEL_WF) return 0;
 	if (gCurrLevelNum == LEVEL_RR) return 0;
 	if (gCurrLevelNum == LEVEL_SL) return 0;
+	if (gCurrLevelNum == LEVEL_LLL) return 0;
 
     return !gDebugLevelSelect;
 }

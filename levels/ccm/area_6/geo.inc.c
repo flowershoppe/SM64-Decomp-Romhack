@@ -22,7 +22,7 @@ const GeoLayout ccm_area_6_geo[] = {
 		GEO_TRANSLATE_ROTATE_WITH_DL(LAYER_OPAQUE, 137, 4534, -365, 0, 180, 0, ccm_dl__mesh_032_mesh_layer_1),
 		GEO_TRANSLATE_NODE_WITH_DL(LAYER_OPAQUE, 303, 4374, -881, ccm_dl__mesh_033_mesh_layer_1),
 		GEO_OPEN_NODE(),
-			GEO_DISPLAY_LIST(LAYER_OPAQUE, ccm_dl_final_revert_mesh_layer_1_006),
+			GEO_DISPLAY_LIST(LAYER_OPAQUE, ccm_dl_final_revert_mesh_layer_1_007),
 		GEO_CLOSE_NODE(),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),

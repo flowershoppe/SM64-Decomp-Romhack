@@ -85,4 +85,5 @@ build/us_n64/levels/bbh/leveldata.o: levels/bbh/leveldata.c \
  levels/bbh/area_2/collision.inc.c levels/bbh/area_2/macro.inc.c \
  levels/bbh/area_2/spline.inc.c levels/bbh/area_3/collision.inc.c \
  levels/bbh/area_3/macro.inc.c levels/bbh/area_3/spline.inc.c \
- levels/bbh/model.inc.c
+ levels/bbh/area_4/collision.inc.c levels/bbh/area_4/macro.inc.c \
+ levels/bbh/area_4/spline.inc.c levels/bbh/model.inc.c

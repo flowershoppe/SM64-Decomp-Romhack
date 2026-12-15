@@ -112,8 +112,9 @@ build/us_n64/levels/scripts.o: levels/scripts.c include/n64/ultra64.h \
  levels/rr/header.inc.h levels/castle_grounds/header.h \
  levels/bitdw/header.h levels/vcutm/header.h levels/bitfs/header.h \
  levels/sa/header.h levels/bits/header.h levels/lll/header.h \
- levels/ddd/header.h levels/wf/header.h levels/wf/header.inc.h \
- levels/ending/header.h levels/castle_courtyard/header.h \
- levels/pss/header.h levels/cotmc/header.h levels/totwc/header.h \
- levels/bowser_1/header.h levels/wmotr/header.h levels/bowser_2/header.h \
- levels/bowser_3/header.h levels/ttm/header.h levels/level_defines.h
+ levels/lll/header.inc.h levels/ddd/header.h levels/wf/header.h \
+ levels/wf/header.inc.h levels/ending/header.h \
+ levels/castle_courtyard/header.h levels/pss/header.h \
+ levels/cotmc/header.h levels/totwc/header.h levels/bowser_1/header.h \
+ levels/wmotr/header.h levels/bowser_2/header.h levels/bowser_3/header.h \
+ levels/ttm/header.h levels/level_defines.h

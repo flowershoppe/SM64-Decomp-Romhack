@@ -43,12 +43,13 @@ build/us_n64/levels/lll/geo.o: levels/lll/geo.c include/n64/ultra64.h \
  src/game/puppycam2.h include/level_table.h src/game/moving_texture.h \
  src/game/screen_transition.h src/game/paintings.h \
  include/make_const_nonconst.h levels/lll/header.h \
- levels/lll/areas/1/4/geo.inc.c levels/lll/areas/1/5/geo.inc.c \
- levels/lll/areas/1/6/geo.inc.c levels/lll/areas/1/7/geo.inc.c \
- levels/lll/areas/1/8/geo.inc.c levels/lll/areas/1/9/geo.inc.c \
- levels/lll/areas/1/10/geo.inc.c levels/lll/areas/1/11/geo.inc.c \
- levels/lll/areas/1/12/geo.inc.c levels/lll/areas/1/13/geo.inc.c \
- levels/lll/areas/1/14/geo.inc.c levels/lll/areas/1/15/geo.inc.c \
+ levels/lll/header.inc.h levels/lll/areas/1/4/geo.inc.c \
+ levels/lll/areas/1/5/geo.inc.c levels/lll/areas/1/6/geo.inc.c \
+ levels/lll/areas/1/7/geo.inc.c levels/lll/areas/1/8/geo.inc.c \
+ levels/lll/areas/1/9/geo.inc.c levels/lll/areas/1/10/geo.inc.c \
+ levels/lll/areas/1/11/geo.inc.c levels/lll/areas/1/12/geo.inc.c \
+ levels/lll/areas/1/13/geo.inc.c levels/lll/areas/1/14/geo.inc.c \
+ levels/lll/areas/1/15/geo.inc.c \
  levels/lll/moving_octagonal_mesh_platform/geo.inc.c \
  levels/lll/drawbridge_part/geo.inc.c \
  levels/lll/rotating_block_fire_bars/geo.inc.c \
@@ -63,4 +64,5 @@ build/us_n64/levels/lll/geo.o: levels/lll/geo.c include/n64/ultra64.h \
  levels/lll/puzzle_piece/geo.inc.c \
  levels/lll/sinking_rock_block/geo.inc.c levels/lll/rolling_log/geo.inc.c \
  levels/lll/areas/1/geo.inc.c levels/lll/volcano_falling_trap/geo.inc.c \
- levels/lll/areas/2/geo.inc.c
+ levels/lll/areas/2/geo.inc.c levels/lll/geo.inc.c \
+ levels/lll/area_1/geo.inc.c src/game/envfx_snow.h

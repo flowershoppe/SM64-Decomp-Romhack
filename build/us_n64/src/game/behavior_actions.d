@@ -78,8 +78,8 @@ build/us_n64/src/game/behavior_actions.o: src/game/behavior_actions.c \
  src/game/behaviors/coin.inc.c src/game/behaviors/collide_particles.inc.c \
  src/game/behaviors/door.inc.c src/game/behaviors/thwomp.inc.c \
  src/game/behaviors/tumbling_bridge.inc.c levels/bbh/header.h \
- levels/bbh/header.inc.h levels/lll/header.h levels/bitfs/header.h \
- src/game/behaviors/elevator.inc.c \
+ levels/bbh/header.inc.h levels/lll/header.h levels/lll/header.inc.h \
+ levels/bitfs/header.h src/game/behaviors/elevator.inc.c \
  src/game/behaviors/water_mist_particle.inc.c \
  src/game/behaviors/break_particles.inc.c \
  src/game/behaviors/water_mist.inc.c \

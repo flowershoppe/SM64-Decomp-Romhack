@@ -3158,7 +3158,7 @@ void reset_camera(struct Camera *c) {
     sBehindMarioSoundTimer = 0;
     sCSideButtonYaw = 0;
     s8DirModeBaseYaw = 0;
-    s8DirModeYawOffset = 0;
+    s8DirModeYawOffset = gMarioState->faceAngle[1] + 0x7fff;//cur_obj_nearest_object_with_behavior(bhvCheckpoint)->oFaceAngleYaw; //warp camera direction
     c->doorStatus = DOOR_DEFAULT;
     sMarioCamState->headRotation[0] = 0;
     sMarioCamState->headRotation[1] = 0;
@@ -5985,6 +5985,9 @@ struct CameraTrigger sCamJRB[] = {
 	NULL_TRIGGER
 };
 struct CameraTrigger sCamWF[] = {
+	NULL_TRIGGER
+};
+struct CameraTrigger sCamLLL[] = {
 	NULL_TRIGGER
 };
 struct CameraTrigger *sCameraTriggers[LEVEL_COUNT + 1] = {
@@ -10312,7 +10315,7 @@ u8 sDanceCutsceneIndexTable[][4] = {
 u8 sZoomOutAreaMasks[] = {
 	ZOOMOUT_AREA_MASK(0, 0, 0, 0, 0, 0, 0, 0), // Unused         | Unused
 	ZOOMOUT_AREA_MASK(0, 0, 0, 0, 0, 0, 0, 0), // Unused         | Unused
-	ZOOMOUT_AREA_MASK(1, 1, 1, 0, 1, 1, 1, 1), // BBH            | CCM
+	ZOOMOUT_AREA_MASK(1, 1, 1, 1, 1, 1, 1, 1), // BBH            | CCM
 	ZOOMOUT_AREA_MASK(1, 0, 0, 0, 0, 0, 0, 0), // CASTLE_INSIDE  | HMC
 	ZOOMOUT_AREA_MASK(1, 0, 0, 0, 1, 0, 0, 0), // SSL            | BOB
 	ZOOMOUT_AREA_MASK(1, 0, 0, 0, 1, 0, 0, 0), // SL             | WDW

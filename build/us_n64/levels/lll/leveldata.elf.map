@@ -216,94 +216,207 @@ LOAD build/us_n64/levels/lll/leveldata.o
  *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
                 0x0000000007000000                . = DATA_SEGMENT_RELRO_END (., 0x0)
 
-.data           0x0000000007000000    0x26db0 load address 0x0000000007000018
+.data           0x0000000007000000    0x2c6f8 load address 0x0000000007000018
                 0x0000000007000000                _fdata = .
  *(.data .data.* .gnu.linkonce.d.*)
- .data          0x0000000007000000    0x26db0 build/us_n64/levels/lll/leveldata.o
-                0x0000000007000000                lll_dl_lavafall_volcano
-                0x0000000007000050                lll_movtex_tris_lavafall_volcano
-                0x00000000070000f8                lll_movtex_volcano_floor_lava
-                0x0000000007000128                lll_dl_lava_floor
-                0x0000000007000150                lll_movtex_tris_lava_floor
-                0x00000000070001ac                lll_seg7_trajectory_07028660
-                0x0000000007000298                lll_seg7_trajectory_0702856C
-                0x000000000700038c                lll_seg7_collision_falling_wall
-                0x0000000007000434                lll_seg7_area_2_macro_objs
-                0x000000000700053c                lll_seg7_area_2_collision
-                0x0000000007003140                lll_seg7_dl_07025EC0
-                0x0000000007003400                lll_seg7_dl_07025BD8
-                0x00000000070035b8                lll_seg7_dl_07025A48
-                0x00000000070039a8                lll_seg7_dl_070255D8
-                0x0000000007004260                lll_seg7_dl_07024C18
-                0x0000000007005600                lll_seg7_dl_070235C8
-                0x000000000700ab50                lll_seg7_collision_hexagonal_platform
-                0x000000000700ac24                lll_seg7_collision_pitoune
-                0x000000000700ad70                lll_seg7_collision_floating_block
-                0x000000000700adfc                lll_seg7_collision_puzzle_piece
-                0x000000000700ae30                lll_seg7_collision_inverted_pyramid
-                0x000000000700ae8c                lll_seg7_collision_sinking_pyramids
-                0x000000000700af6c                lll_seg7_collision_slow_tilting_platform
-                0x000000000700afbc                lll_seg7_collision_rotating_platform
-                0x000000000700b178                lll_seg7_collision_0701D21C
-                0x000000000700b204                lll_seg7_collision_wood_piece
-                0x000000000700b238                lll_seg7_collision_rotating_fire_bars
-                0x000000000700b30c                lll_seg7_collision_drawbridge
-                0x000000000700b340                lll_seg7_collision_octagonal_moving_platform
-                0x000000000700b45c                lll_seg7_area_1_macro_objs
-                0x000000000700b65c                lll_seg7_area_1_collision
-                0x000000000700dc88                lll_seg7_dl_0701AD70
-                0x000000000700e118                lll_seg7_dl_0701A878
-                0x000000000700e368                lll_seg7_dl_bowser_puzzle_piece_shadow
-                0x000000000700e3a8                lll_seg7_dl_bowser_puzzle_piece_14
-                0x000000000700e3d8                lll_seg7_dl_bowser_puzzle_piece_13
-                0x000000000700e408                lll_seg7_dl_bowser_puzzle_piece_12
-                0x000000000700e438                lll_seg7_dl_bowser_puzzle_piece_11
-                0x000000000700e468                lll_seg7_dl_bowser_puzzle_piece_10
-                0x000000000700e498                lll_seg7_dl_bowser_puzzle_piece_9
-                0x000000000700e4c8                lll_seg7_dl_bowser_puzzle_piece_8
-                0x000000000700e4f8                lll_seg7_dl_bowser_puzzle_piece_7
-                0x000000000700e528                lll_seg7_dl_bowser_puzzle_piece_6
-                0x000000000700e558                lll_seg7_dl_bowser_puzzle_piece_5
-                0x000000000700e588                lll_seg7_dl_bowser_puzzle_piece_4
-                0x000000000700e5b8                lll_seg7_dl_bowser_puzzle_piece_3
-                0x000000000700e5e8                lll_seg7_dl_bowser_puzzle_piece_2
-                0x000000000700e618                lll_seg7_dl_bowser_puzzle_piece_1
-                0x000000000700e768                lll_seg7_dl_0701A1F0
-                0x000000000700e950                lll_seg7_dl_0701A010
-                0x000000000700ed40                lll_seg7_dl_07019C08
-                0x000000000700ef20                lll_seg7_dl_07019A08
-                0x000000000700f4d8                lll_seg7_dl_070193E0
-                0x000000000700f740                lll_seg7_dl_07019160
-                0x000000000700f9a8                lll_seg7_dl_07018EF8
-                0x000000000700fbf8                lll_seg7_dl_07018C90
-                0x000000000700fe48                lll_seg7_dl_07018A30
-                0x00000000070101b0                lll_seg7_dl_07018680
-                0x00000000070104a8                lll_seg7_dl_07018380
-                0x00000000070108a0                lll_seg7_dl_07017F40
-                0x0000000007010c20                lll_seg7_dl_07017B50
-                0x0000000007010eb8                lll_seg7_dl_070178A8
-                0x0000000007011230                lll_seg7_dl_070174E0
-                0x0000000007011b70                lll_seg7_dl_07016B00
-                0x0000000007011fe0                lll_seg7_dl_070165C8
-                0x0000000007012330                lll_seg7_dl_07016250
-                0x0000000007012740                lll_seg7_dl_07015E20
-                0x0000000007012870                lll_seg7_dl_07015C88
-                0x0000000007013038                lll_seg7_dl_07015458
-                0x0000000007013820                lll_seg7_dl_07014BD8
-                0x0000000007013c30                lll_seg7_dl_07014788
-                0x00000000070145b0                lll_seg7_dl_07013D28
-                0x00000000070149c0                lll_seg7_dl_070138F8
-                0x0000000007014ae8                lll_seg7_dl_070137C0
-                0x0000000007014cc8                lll_seg7_dl_070134E0
+ .data          0x0000000007000000    0x2c6f8 build/us_n64/levels/lll/leveldata.o
+                0x0000000007000000                lll_dl_final_revert_mesh_layer_4
+                0x0000000007000040                lll_dl_final_revert_mesh_layer_5
+                0x0000000007000080                lll_dl_final_revert_mesh_layer_1
+                0x00000000070000c0                lll_dl_Plane_004_mesh_layer_1
+                0x0000000007000118                lll_dl_Plane_003_mesh_layer_5
+                0x0000000007000158                lll_dl_Plane_001_mesh_layer_4
+                0x0000000007000198                lll_dl_Plane_001_mesh_layer_1
+                0x00000000070001f0                lll_dl_death_mesh_layer_5
+                0x0000000007000230                lll_dl_Cylinder_013_mesh_layer_1
+                0x0000000007000270                lll_dl_Cube_129_mesh_layer_5
+                0x00000000070002b0                lll_dl_Cube_050_mesh_layer_1
+                0x0000000007000308                lll_dl_Cube_005_mesh_layer_5
+                0x0000000007000348                lll_dl_Cube_004_mesh_layer_5
+                0x0000000007000388                lll_dl_Cube_003_mesh_layer_5
+                0x00000000070003c8                lll_dl_Cube_002_mesh_layer_5
+                0x0000000007000408                lll_dl_Cube_001_mesh_layer_1
+                0x0000000007000448                lll_dl_Cube_mesh_layer_1
+                0x00000000070004a0                mat_revert_lll_dl_death_plane
+                0x00000000070004c0                mat_lll_dl_death_plane
+                0x0000000007000540                mat_revert_lll_dl_grate_wind
+                0x0000000007000568                mat_lll_dl_grate_wind
+                0x0000000007000600                mat_revert_lll_dl_stone_tiles
+                0x0000000007000628                mat_lll_dl_stone_tiles
+                0x00000000070006a0                mat_revert_lll_dl_death
+                0x00000000070006c0                mat_lll_dl_death
+                0x0000000007000740                mat_revert_lll_dl_rock
+                0x0000000007000768                mat_lll_dl_rock
+                0x00000000070007e0                mat_revert_lll_dl_f3dlite_material
+                0x0000000007000800                mat_lll_dl_f3dlite_material
+                0x0000000007000860                mat_revert_lll_dl_black
+                0x0000000007000878                mat_lll_dl_black
+                0x00000000070008e8                mat_revert_lll_dl_old_stone
+                0x0000000007000910                mat_lll_dl_old_stone
+                0x0000000007000988                mat_revert_lll_dl_stone_diamond
+                0x00000000070009b0                mat_lll_dl_stone_diamond
+                0x0000000007000a28                lll_dl_Plane_004_mesh_layer_1_tri_1
+                0x0000000007000a78                lll_dl_Plane_004_mesh_layer_1_vtx_1
+                0x0000000007000bd8                lll_dl_Plane_004_mesh_layer_1_tri_0
+                0x0000000007000c10                lll_dl_Plane_004_mesh_layer_1_vtx_0
+                0x0000000007000cd0                lll_dl_Plane_004_mesh_layer_1_vtx_cull
+                0x0000000007000d50                lll_dl_Plane_003_mesh_layer_5_tri_0
+                0x0000000007000d68                lll_dl_Plane_003_mesh_layer_5_vtx_0
+                0x0000000007000da8                lll_dl_Plane_003_mesh_layer_5_vtx_cull
+                0x0000000007000e28                lll_dl_Plane_001_mesh_layer_4_tri_0
+                0x0000000007000e40                lll_dl_Plane_001_mesh_layer_4_vtx_0
+                0x0000000007000e80                lll_dl_Plane_001_mesh_layer_4_vtx_cull
+                0x0000000007000f00                lll_dl_Plane_001_mesh_layer_1_tri_1
+                0x0000000007000f50                lll_dl_Plane_001_mesh_layer_1_vtx_1
+                0x0000000007001140                lll_dl_Plane_001_mesh_layer_1_tri_0
+                0x0000000007001158                lll_dl_Plane_001_mesh_layer_1_vtx_0
+                0x0000000007001198                lll_dl_Plane_001_mesh_layer_1_vtx_cull
+                0x0000000007001218                lll_dl_death_mesh_layer_5_tri_0
+                0x0000000007001230                lll_dl_death_mesh_layer_5_vtx_0
+                0x0000000007001270                lll_dl_death_mesh_layer_5_vtx_cull
+                0x00000000070012f0                lll_dl_Cylinder_013_mesh_layer_1_tri_0
+                0x00000000070013c0                lll_dl_Cylinder_013_mesh_layer_1_vtx_0
+                0x0000000007001820                lll_dl_Cylinder_013_mesh_layer_1_vtx_cull
+                0x00000000070018a0                lll_dl_Cube_129_mesh_layer_5_tri_0
+                0x00000000070018e0                lll_dl_Cube_129_mesh_layer_5_vtx_0
+                0x0000000007001a60                lll_dl_Cube_129_mesh_layer_5_vtx_cull
+                0x0000000007001ae0                lll_dl_Cube_050_mesh_layer_1_tri_1
+                0x0000000007001b40                lll_dl_Cube_050_mesh_layer_1_vtx_1
+                0x0000000007001ce0                lll_dl_Cube_050_mesh_layer_1_tri_0
+                0x0000000007001cf8                lll_dl_Cube_050_mesh_layer_1_vtx_0
+                0x0000000007001d38                lll_dl_Cube_050_mesh_layer_1_vtx_cull
+                0x0000000007001db8                lll_dl_Cube_005_mesh_layer_5_tri_0
+                0x0000000007001df8                lll_dl_Cube_005_mesh_layer_5_vtx_0
+                0x0000000007001f78                lll_dl_Cube_005_mesh_layer_5_vtx_cull
+                0x0000000007001ff8                lll_dl_Cube_004_mesh_layer_5_tri_0
+                0x0000000007002038                lll_dl_Cube_004_mesh_layer_5_vtx_0
+                0x00000000070021b8                lll_dl_Cube_004_mesh_layer_5_vtx_cull
+                0x0000000007002238                lll_dl_Cube_003_mesh_layer_5_tri_0
+                0x0000000007002278                lll_dl_Cube_003_mesh_layer_5_vtx_0
+                0x00000000070023f8                lll_dl_Cube_003_mesh_layer_5_vtx_cull
+                0x0000000007002478                lll_dl_Cube_002_mesh_layer_5_tri_0
+                0x00000000070024b8                lll_dl_Cube_002_mesh_layer_5_vtx_0
+                0x0000000007002638                lll_dl_Cube_002_mesh_layer_5_vtx_cull
+                0x00000000070026b8                lll_dl_Cube_001_mesh_layer_1_tri_0
+                0x00000000070026f8                lll_dl_Cube_001_mesh_layer_1_vtx_0
+                0x0000000007002878                lll_dl_Cube_001_mesh_layer_1_vtx_cull
+                0x00000000070028f8                lll_dl_Cube_mesh_layer_1_tri_1
+                0x0000000007002958                lll_dl_Cube_mesh_layer_1_vtx_1
+                0x0000000007002af8                lll_dl_Cube_mesh_layer_1_tri_0
+                0x0000000007002b10                lll_dl_Cube_mesh_layer_1_vtx_0
+                0x0000000007002b50                lll_dl_Cube_mesh_layer_1_vtx_cull
+                0x0000000007002bd0                lll_dl_grate_pal_rgba16
+                0x0000000007002cb8                lll_dl_grate_pal_rgba16_aligner
+                0x0000000007002cc0                lll_dl_grate_ci8
+                0x00000000070030c0                lll_dl_grate_ci8_aligner
+                0x00000000070030c8                lll_dl_KKIIDDZZ_DAT_1062__p00_pal_rgba16
+                0x0000000007003170                lll_dl_KKIIDDZZ_DAT_1062__p00_pal_rgba16_aligner
+                0x0000000007003178                lll_dl_KKIIDDZZ_DAT_1062__p00_ci8
+                0x0000000007003578                lll_dl_KKIIDDZZ_DAT_1062__p00_ci8_aligner
+                0x0000000007003580                lll_dl_invisible_ia8
+                0x0000000007003980                lll_dl_invisible_ia8_aligner
+                0x0000000007003988                lll_dl__25_pal_rgba16
+                0x00000000070039f8                lll_dl__25_pal_rgba16_aligner
+                0x0000000007003a00                lll_dl__25_ci8
+                0x0000000007003e00                lll_dl__25_ci8_aligner
+                0x0000000007003e08                lll_dl_icet2_ia8
+                0x0000000007004208                lll_dl_icet2_ia8_aligner
+                0x0000000007004210                lll_dl_black_i8
+                0x0000000007004610                lll_dl_black_i8_aligner
+                0x0000000007004618                lll_dl_KKIIDDZZ_DAT_1059__p00_pal_rgba16
+                0x00000000070046a0                lll_dl_KKIIDDZZ_DAT_1059__p00_pal_rgba16_aligner
+                0x00000000070046a8                lll_dl_KKIIDDZZ_DAT_1059__p00_ci8
+                0x0000000007004aa8                lll_dl_KKIIDDZZ_DAT_1059__p00_ci8_aligner
+                0x0000000007004ab0                lll_dl_KKIIDDZZ_DAT_1061__p00_pal_rgba16
+                0x0000000007004b78                lll_dl_KKIIDDZZ_DAT_1061__p00_pal_rgba16_aligner
+                0x0000000007004b80                lll_dl_KKIIDDZZ_DAT_1061__p00_ci8
+                0x0000000007004f80                lll_dl_KKIIDDZZ_DAT_1061__p00_ci8_aligner
+                0x0000000007004f88                lll_area_1_macro_objs
+                0x0000000007004f8c                lll_area_1_collision
+                0x0000000007005948                lll_dl_lavafall_volcano
+                0x0000000007005998                lll_movtex_tris_lavafall_volcano
+                0x0000000007005a40                lll_movtex_volcano_floor_lava
+                0x0000000007005a70                lll_dl_lava_floor
+                0x0000000007005a98                lll_movtex_tris_lava_floor
+                0x0000000007005af4                lll_seg7_trajectory_07028660
+                0x0000000007005be0                lll_seg7_trajectory_0702856C
+                0x0000000007005cd4                lll_seg7_collision_falling_wall
+                0x0000000007005d7c                lll_seg7_area_2_macro_objs
+                0x0000000007005e84                lll_seg7_area_2_collision
+                0x0000000007008a88                lll_seg7_dl_07025EC0
+                0x0000000007008d48                lll_seg7_dl_07025BD8
+                0x0000000007008f00                lll_seg7_dl_07025A48
+                0x00000000070092f0                lll_seg7_dl_070255D8
+                0x0000000007009ba8                lll_seg7_dl_07024C18
+                0x000000000700af48                lll_seg7_dl_070235C8
+                0x0000000007010498                lll_seg7_collision_hexagonal_platform
+                0x000000000701056c                lll_seg7_collision_pitoune
+                0x00000000070106b8                lll_seg7_collision_floating_block
+                0x0000000007010744                lll_seg7_collision_puzzle_piece
+                0x0000000007010778                lll_seg7_collision_inverted_pyramid
+                0x00000000070107d4                lll_seg7_collision_sinking_pyramids
+                0x00000000070108b4                lll_seg7_collision_slow_tilting_platform
+                0x0000000007010904                lll_seg7_collision_rotating_platform
+                0x0000000007010ac0                lll_seg7_collision_0701D21C
+                0x0000000007010b4c                lll_seg7_collision_wood_piece
+                0x0000000007010b80                lll_seg7_collision_rotating_fire_bars
+                0x0000000007010c54                lll_seg7_collision_drawbridge
+                0x0000000007010c88                lll_seg7_collision_octagonal_moving_platform
+                0x0000000007010da4                lll_seg7_area_1_macro_objs
+                0x0000000007010fa4                lll_seg7_area_1_collision
+                0x00000000070135d0                lll_seg7_dl_0701AD70
+                0x0000000007013a60                lll_seg7_dl_0701A878
+                0x0000000007013cb0                lll_seg7_dl_bowser_puzzle_piece_shadow
+                0x0000000007013cf0                lll_seg7_dl_bowser_puzzle_piece_14
+                0x0000000007013d20                lll_seg7_dl_bowser_puzzle_piece_13
+                0x0000000007013d50                lll_seg7_dl_bowser_puzzle_piece_12
+                0x0000000007013d80                lll_seg7_dl_bowser_puzzle_piece_11
+                0x0000000007013db0                lll_seg7_dl_bowser_puzzle_piece_10
+                0x0000000007013de0                lll_seg7_dl_bowser_puzzle_piece_9
+                0x0000000007013e10                lll_seg7_dl_bowser_puzzle_piece_8
+                0x0000000007013e40                lll_seg7_dl_bowser_puzzle_piece_7
+                0x0000000007013e70                lll_seg7_dl_bowser_puzzle_piece_6
+                0x0000000007013ea0                lll_seg7_dl_bowser_puzzle_piece_5
+                0x0000000007013ed0                lll_seg7_dl_bowser_puzzle_piece_4
+                0x0000000007013f00                lll_seg7_dl_bowser_puzzle_piece_3
+                0x0000000007013f30                lll_seg7_dl_bowser_puzzle_piece_2
+                0x0000000007013f60                lll_seg7_dl_bowser_puzzle_piece_1
+                0x00000000070140b0                lll_seg7_dl_0701A1F0
+                0x0000000007014298                lll_seg7_dl_0701A010
+                0x0000000007014688                lll_seg7_dl_07019C08
+                0x0000000007014868                lll_seg7_dl_07019A08
+                0x0000000007014e20                lll_seg7_dl_070193E0
+                0x0000000007015088                lll_seg7_dl_07019160
+                0x00000000070152f0                lll_seg7_dl_07018EF8
+                0x0000000007015540                lll_seg7_dl_07018C90
+                0x0000000007015790                lll_seg7_dl_07018A30
+                0x0000000007015af8                lll_seg7_dl_07018680
+                0x0000000007015df0                lll_seg7_dl_07018380
+                0x00000000070161e8                lll_seg7_dl_07017F40
+                0x0000000007016568                lll_seg7_dl_07017B50
+                0x0000000007016800                lll_seg7_dl_070178A8
+                0x0000000007016b78                lll_seg7_dl_070174E0
+                0x00000000070174b8                lll_seg7_dl_07016B00
+                0x0000000007017928                lll_seg7_dl_070165C8
+                0x0000000007017c78                lll_seg7_dl_07016250
+                0x0000000007018088                lll_seg7_dl_07015E20
+                0x00000000070181b8                lll_seg7_dl_07015C88
+                0x0000000007018980                lll_seg7_dl_07015458
+                0x0000000007019168                lll_seg7_dl_07014BD8
+                0x0000000007019578                lll_seg7_dl_07014788
+                0x0000000007019ef8                lll_seg7_dl_07013D28
+                0x000000000701a308                lll_seg7_dl_070138F8
+                0x000000000701a430                lll_seg7_dl_070137C0
+                0x000000000701a610                lll_seg7_dl_070134E0
 
 .data1
  *(.data1)
 
 .got.plt
  *(.got.plt)
-                0x0000000007026db0                . = .
-                0x0000000007026db0                . = .
-                0x000000000702eda0                _gp = (ALIGN (0x10) + 0x7ff0)
+                0x000000000702c6f8                . = .
+                0x000000000702c6f8                . = .
+                0x00000000070346f0                _gp = (ALIGN (0x10) + 0x7ff0)
 
 .got
  *(.got)
@@ -316,29 +429,29 @@ LOAD build/us_n64/levels/lll/leveldata.o
 
 .lit4
  *(.lit4)
-                0x0000000007026db0                _edata = .
+                0x000000000702c6f8                _edata = .
                 [!provide]                        PROVIDE (edata = .)
-                0x0000000007026db0                . = .
-                0x0000000007026db0                __bss_start = .
-                0x0000000007026db0                _fbss = .
+                0x000000000702c6f8                . = .
+                0x000000000702c6f8                __bss_start = .
+                0x000000000702c6f8                _fbss = .
 
 .sbss
  *(.dynsbss)
  *(.sbss .sbss.* .gnu.linkonce.sb.*)
  *(.scommon)
 
-.bss            0x0000000007026db0        0x0 load address 0x0000000007026dc8
+.bss            0x000000000702c6f8        0x0 load address 0x000000000702c710
  *(.dynbss)
  *(.bss .bss.* .gnu.linkonce.b.*)
- .bss           0x0000000007026db0        0x0 build/us_n64/levels/lll/leveldata.o
+ .bss           0x000000000702c6f8        0x0 build/us_n64/levels/lll/leveldata.o
  *(COMMON)
-                0x0000000007026db0                . = ALIGN ((. != 0x0)?0x4:0x1)
-                0x0000000007026db0                . = ALIGN (0x4)
-                0x0000000007026db0                . = SEGMENT_START ("ldata-segment", .)
-                0x0000000007026db0                . = ALIGN (0x4)
-                0x0000000007026db0                _end = .
+                0x000000000702c6f8                . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x000000000702c6f8                . = ALIGN (0x4)
+                0x000000000702c6f8                . = SEGMENT_START ("ldata-segment", .)
+                0x000000000702c6f8                . = ALIGN (0x4)
+                0x000000000702c6f8                _end = .
                 [!provide]                        PROVIDE (end = .)
-                0x0000000007026db0                . = DATA_SEGMENT_END (.)
+                0x000000000702c6f8                . = DATA_SEGMENT_END (.)
 
 .stab
  *(.stab)

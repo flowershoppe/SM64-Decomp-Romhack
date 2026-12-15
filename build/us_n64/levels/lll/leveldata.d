@@ -113,4 +113,7 @@ build/us_n64/levels/lll/leveldata.o: levels/lll/leveldata.c \
  levels/lll/volcano_falling_trap/model.inc.c \
  levels/lll/areas/2/collision.inc.c levels/lll/areas/2/macro.inc.c \
  levels/lll/volcano_falling_trap/collision.inc.c \
- levels/lll/areas/2/trajectory.inc.c levels/lll/areas/2/movtext.inc.c
+ levels/lll/areas/2/trajectory.inc.c levels/lll/areas/2/movtext.inc.c \
+ levels/lll/leveldata.inc.c levels/lll/area_1/collision.inc.c \
+ levels/lll/area_1/macro.inc.c levels/lll/area_1/spline.inc.c \
+ levels/lll/model.inc.c

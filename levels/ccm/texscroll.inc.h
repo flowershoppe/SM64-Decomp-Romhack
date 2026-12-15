@@ -39,6 +39,8 @@ extern void scroll_ccm_dl_Cube_154_mesh_layer_1_vtx_0();
 extern void scroll_ccm_dl_Cube_156_mesh_layer_1_vtx_0();
 extern void scroll_ccm_dl_Cube_158_mesh_layer_1_vtx_0();
 extern void scroll_ccm_dl_Cube_160_mesh_layer_1_vtx_0();
+extern void scroll_ccm_dl_Cube_166_mesh_layer_1_vtx_0();
+extern void scroll_ccm_dl_Cube_167_mesh_layer_1_vtx_0();
 extern void scroll_ccm_dl_Cube_188_mesh_layer_1_vtx_0();
 extern void scroll_ccm_dl_Cube_190_mesh_layer_1_vtx_0();
 extern void scroll_ccm_dl_Cube_192_mesh_layer_1_vtx_0();

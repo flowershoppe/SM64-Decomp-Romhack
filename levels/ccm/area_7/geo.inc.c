@@ -33,7 +33,7 @@ const GeoLayout ccm_area_7_geo[] = {
 		GEO_OPEN_NODE(),
 			GEO_DISPLAY_LIST(LAYER_TRANSPARENT, ccm_dl_Cube_002_mesh_layer_5),
 			GEO_DISPLAY_LIST(LAYER_TRANSPARENT, ccm_dl_final_revert_mesh_layer_5_004),
-			GEO_DISPLAY_LIST(LAYER_OPAQUE, ccm_dl_final_revert_mesh_layer_1_007),
+			GEO_DISPLAY_LIST(LAYER_OPAQUE, ccm_dl_final_revert_mesh_layer_1_008),
 		GEO_CLOSE_NODE(),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
