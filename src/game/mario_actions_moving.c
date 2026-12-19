@@ -135,7 +135,9 @@ void slide_bonk(struct MarioState *m, u32 fastAction, u32 slowAction) {
 s32 set_triple_jump_action(struct MarioState *m, UNUSED u32 action, UNUSED u32 actionArg) {
     if(m->floor->object != NULL){
         if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-            return FALSE;
+            if(m->floor->object->oInteractiveTabletState != 2){
+                return FALSE;
+            }
         }
     }
     if (m->flags & MARIO_WING_CAP) {
@@ -495,9 +497,11 @@ s32 check_ground_dive_or_punch(struct MarioState *m) {
         //! Speed kick (shoutouts to SimpleFlips)
         if (m->forwardVel >= 29.0f && m->controller->stickMag > 48.0f) {
             if(m->floor->object != NULL){
-                if(m->floor->object->behavior != segmented_to_virtual(bhvInteractiveTablet)){
-                    m->vel[1] = 20.0f;
-                    return set_mario_action(m, ACT_DIVE, 1);
+                if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
+                    if(m->floor->object->oInteractiveTabletState == 2){
+                        m->vel[1] = 20.0f;
+                        return set_mario_action(m, ACT_DIVE, 1);
+                    }
                 }
             }
         }
@@ -778,7 +782,9 @@ s32 act_walking(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
 #ifdef EASIER_LONG_JUMPS
@@ -846,7 +852,9 @@ s32 act_move_punching(struct MarioState *m) {
     if (m->actionState == ACT_STATE_MOVE_PUNCHING_CAN_JUMP_KICK && (m->input & INPUT_A_DOWN)) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
        return set_mario_action(m, ACT_JUMP_KICK, 0);
@@ -898,7 +906,9 @@ s32 act_hold_walking(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_HOLD_JUMP, 0);
@@ -978,7 +988,9 @@ s32 act_turning_around(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_SIDE_FLIP, 0);
@@ -1034,7 +1046,9 @@ s32 act_finish_turning_around(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_SIDE_FLIP, 0);
@@ -1116,7 +1130,9 @@ s32 act_decelerating(struct MarioState *m) {
         if (m->input & INPUT_A_PRESSED) {
             if(m->floor->object != NULL){
                 if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                    return FALSE;
+                    if(m->floor->object->oInteractiveTabletState != 2){
+                        return FALSE;
+                    }
                 }
             }
             return set_jump_from_landing(m);
@@ -1190,7 +1206,9 @@ s32 act_hold_decelerating(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_HOLD_JUMP, 0);
@@ -1249,7 +1267,9 @@ s32 act_riding_shell_ground(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_mario_action(m, ACT_RIDING_SHELL_JUMP, 0);
@@ -1307,7 +1327,9 @@ s32 act_crawling(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_JUMP, 0);
@@ -1356,7 +1378,9 @@ s32 act_burning_ground(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_mario_action(m, ACT_BURNING_JUMP, 0);
@@ -1478,7 +1502,9 @@ s32 common_slide_action_with_jump(struct MarioState *m, u32 stopAction, u32 jump
         if (m->actionState == 1) {
             if(m->floor->object != NULL){
                 if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                    return FALSE;
+                    if(m->floor->object->oInteractiveTabletState != 2){
+                        return FALSE;
+                    }
                 }
             }
             return set_jumping_action(m, jumpAction, 0);
@@ -1491,7 +1517,9 @@ s32 common_slide_action_with_jump(struct MarioState *m, u32 stopAction, u32 jump
         if (m->input & INPUT_A_PRESSED) {
             if(m->floor->object != NULL){
                 if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                    return FALSE;
+                    if(m->floor->object->oInteractiveTabletState != 2){
+                        return FALSE;
+                    }
                 }
             }
             return set_jumping_action(m, jumpAction, 0);
@@ -1537,7 +1565,9 @@ s32 act_crouch_slide(struct MarioState *m) {
         if (m->input & INPUT_A_PRESSED) {
             if(m->floor->object != NULL){
                 if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                    return FALSE;
+                    if(m->floor->object->oInteractiveTabletState != 2){
+                        return FALSE;
+                    }
                 }
             }
             if (m->forwardVel > 10.0f) {
@@ -1557,7 +1587,9 @@ s32 act_crouch_slide(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_JUMP, 0);
@@ -1575,7 +1607,9 @@ s32 act_slide_kick_slide(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
 #if ENABLE_RUMBLE
@@ -1615,7 +1649,9 @@ s32 stomach_slide_action(struct MarioState *m, u32 stopAction, u32 airAction, s3
 #endif
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
             return drop_and_set_mario_action(
@@ -1652,7 +1688,9 @@ s32 act_dive_slide(struct MarioState *m) {
 #endif
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_mario_action(m, m->forwardVel > 0.0f ? ACT_FORWARD_ROLLOUT : ACT_BACKWARD_ROLLOUT,
@@ -1869,7 +1907,9 @@ s32 common_landing_cancels(struct MarioState *m, struct LandingAction *landingAc
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return setAPressAction(m, landingAction->aPressedAction, 0);

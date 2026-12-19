@@ -30,7 +30,9 @@ s32 check_common_idle_cancels(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED){
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_JUMP, 0);
@@ -82,7 +84,9 @@ s32 check_common_hold_idle_cancels(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_HOLD_JUMP, 0);
@@ -519,7 +523,9 @@ s32 act_crouching(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_BACKFLIP, 0);
@@ -693,7 +699,9 @@ s32 act_start_crouching(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_BACKFLIP, 0);
@@ -723,7 +731,9 @@ s32 act_stop_crouching(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_jumping_action(m, ACT_BACKFLIP, 0);
@@ -846,7 +856,9 @@ s32 check_common_landing_cancels(struct MarioState *m, u32 action) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         if (!action) {
@@ -1057,12 +1069,13 @@ s32 act_ground_pound_land(struct MarioState *m) {
 
 s32 act_first_person(struct MarioState *m) {
     s32 exit = (m->input & (INPUT_OFF_FLOOR | INPUT_ABOVE_SLIDE | INPUT_STOMPED)) != 0;
-
     if (m->actionState == ACT_STATE_FIRST_PERSON_SET_MODE) {
+        m->marioObj->header.gfx.node.flags &= ~GRAPH_RENDER_ACTIVE;
         lower_background_noise(2);
         set_camera_mode(m->area->camera, CAMERA_MODE_C_UP, 16);
         m->actionState = ACT_STATE_FIRST_PERSON_IDLE;
     } else if (!(m->input & INPUT_FIRST_PERSON) || exit) {
+        m->marioObj->header.gfx.node.flags |= GRAPH_RENDER_ACTIVE;
         raise_background_noise(2);
         // Go back to the last camera mode
         set_camera_mode(m->area->camera, -1, 1);

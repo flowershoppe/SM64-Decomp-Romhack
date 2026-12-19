@@ -976,7 +976,9 @@ u32 set_mario_action(struct MarioState *m, u32 action, u32 actionArg) {
 s32 set_jump_from_landing(struct MarioState *m) {
     if(m->floor->object != NULL){
         if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-            return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
         }
     }
     if (m->quicksandDepth >= 11.0f) {
@@ -1079,7 +1081,9 @@ s32 check_common_action_exits(struct MarioState *m) {
     if (m->input & INPUT_A_PRESSED) {
         if(m->floor->object != NULL){
             if(m->floor->object->behavior == segmented_to_virtual(bhvInteractiveTablet)){
-                return FALSE;
+                if(m->floor->object->oInteractiveTabletState != 2){
+                    return FALSE;
+                }
             }
         }
         return set_mario_action(m, ACT_JUMP, 0);
